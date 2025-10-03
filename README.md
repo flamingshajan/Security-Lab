@@ -1,4 +1,12 @@
-##
-PROJECT TITLE:"Security Lab Setup"
-DESCREPTION : This projects contain my setup files for security Lab theme including learning goals git basics knowledge logs and system test script 
-INSTRUCTION : To run the system test "node system_test.js"# Security-Lab
+# Green Energy Lab Setup
+
+## Description
+This folder contains my setup files for the Security Lab assignment: learning goals, git basics, knowledge log, and a Node.js system test.
+
+## Run the test
+1. Open terminal in this folder.
+2. Run: `node system_test.js`
+You should see: "Security Lab: Ready for Development!"
+
+## GitHub Repository
+(https://github.com/flamingshajan/Security-Lab.git)

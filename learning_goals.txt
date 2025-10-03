@@ -1,0 +1,5 @@
+1. Learn how to design and build efficient REST APIs.
+2. Gain proficiency with databases (MongoDB/Postgres) and querying.
+3. Understand authentication,
+4. Learn authorization 
+4  Learn backend security best practices.
